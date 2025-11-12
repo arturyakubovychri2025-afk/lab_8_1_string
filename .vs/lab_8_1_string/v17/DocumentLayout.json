@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\lab_8_1_string\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A6E82D0F-4EC8-404C-8304-0D5CAFB0F1F2}|lab_8_1_string\\lab_8_1_string.vcxproj|C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\lab_8_1_string\\lab_8_1_string\\lab_8_1_string.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A6E82D0F-4EC8-404C-8304-0D5CAFB0F1F2}|lab_8_1_string\\lab_8_1_string.vcxproj|solutionrelative:lab_8_1_string\\lab_8_1_string.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab_8_1_string.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\lab_8_1_string\\lab_8_1_string\\lab_8_1_string.cpp",
+              "RelativeDocumentMoniker": "lab_8_1_string\\lab_8_1_string.cpp",
+              "ToolTip": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\lab_8_1_string\\lab_8_1_string\\lab_8_1_string.cpp",
+              "RelativeToolTip": "lab_8_1_string\\lab_8_1_string.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-09T09:29:42.371Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
